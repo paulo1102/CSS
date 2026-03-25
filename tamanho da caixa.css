@@ -1,0 +1,16 @@
+* {
+    box-sizing: border-box;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: #F54927;
+    padding: 20px;
+    border: 10px solid #0000FF;
+}
+
+/*O border-box faz com que bordas e margens se adequem ao width e height, sem ultrapassá-los;
+o content-box, por sua vez, vai acrescentando os tamanhos de bordas e margens ao width e height
+definidos*/
+

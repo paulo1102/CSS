@@ -1,0 +1,23 @@
+#Título {
+    color: red;
+    font-size: 55px;
+    text-shadow: 10px 10px 10px red;
+}
+
+#Parágrafo {
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Betania Patmos;
+    font-style: italic;
+    line-height: 100px;
+    letter-spacing: 14px;
+    word-spacing: 10px;
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: underline;
+}
+
+#Botão {
+    background: green;
+}

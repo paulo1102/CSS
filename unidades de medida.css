@@ -1,0 +1,13 @@
+/*
+ABSOLUTAS
+px (pixels) - mais usado
+in (inches/polegadas)
+cm/mm (centímetro/milímetro)
+
+RELATIVAS (usada para adaptar à diferentes telas (computador, tablet etc)
+% calcula o tamanho relativo ao elemento pai
+vw (view width) 1vw é 1% da largura da janela do navegador
+vh (view height) 1vh é 1% da altura da janela do navegador
+em é a unidade relativa ao elemento pai
+rem é a unidade relativa ao elemento raiz
+*/
